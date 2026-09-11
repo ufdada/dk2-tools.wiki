@@ -27,19 +27,19 @@
   - [ ] ubyte unk_4[2]; // 192,250
 - [ ] variables
   - [ ] StatType
-    - [ ] UNK_8(8)
-    - [ ] UNK_11(11)
-    - [ ] UNK_12(12)
-    - [ ] UNK_14(14)
-    - [ ] UNK_20(20)
-    - [ ] UNK_23(23)
-    - [ ] UNK_25(25)
-    - [ ] UNK_26(26)
-    - [ ] UNK_29(29)
+    - [x] UNK_8(8) (probably unused)
+    - [x] UNK_11(11)  (probably unused)
+    - [x] UNK_12(12) THREAT_RATING
+    - [x] UNK_14(14)  (probably unused)
+    - [ ] UNK_20(20) // active behavioral stats, scaled by creature state via a shared multiplier table
+    - [ ] UNK_23(23) Some speed per Second, maybe fly?
+    - [ ] UNK_25(25) // never read
+    - [ ] UNK_26(26) // see UNK_20
+    - [ ] UNK_29(29) // see UNK_20
   - [ ] VariableType
     - [ ] 0
     - [ ] 17
-    - [ ] 66
+    - [x] 66
     - [ ] 77
     - [ ] 61
     - [ ] 62
